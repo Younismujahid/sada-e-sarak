@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================================
+# SADA-E-SARAK PROJECT ADDITIONS
+# ==================================
+
+# Machine Learning Models
+*.pt
+*.onnx
+*.pth
+runs/
+wandb/
+
+# Dataset files
+datasets/
+data/
+*.zip
+
+# React / Node.js
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite3
+*.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Generated prediction results
+predictions/
