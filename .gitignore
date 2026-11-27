@@ -234,7 +234,7 @@ runs/
 wandb/
 
 # Dataset files
-datasets/
+/datasets/
 data/
 *.zip
 
